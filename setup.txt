@@ -1,0 +1,5 @@
+Etape 1 : Copieé et colleé le fichier .env.example dans le root du projet et renommez le .env;
+Etape 2 : Lancez composer install et npm install
+Etape 3 : lancez php artisan key:generate et php artisan migrate
+Etape 4 : dans .env remplissez les credentials de vos application linkedin facebook et tiktok
+Etape 5 :  téléchargez puis mettez le fichier application_credential de google dans storage/app/google/credentials.json puis remplissez les credentials de google cloud storage 
